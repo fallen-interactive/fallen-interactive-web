@@ -47,6 +47,30 @@
     ".next/dev/types/**/*.ts"
   ],
   "exclude": [
-    "node_modules"
+    "node_modules",
+    "src/blocks/**/*",
+    "src/collections/Categories.ts",
+    "src/collections/Pages/**/*",
+    "src/collections/Posts/**/*",
+    "src/components/Card/**/*",
+    "src/components/CollectionArchive/**/*",
+    "src/components/Link/**/*",
+    "src/components/Pagination/**/*",
+    "src/components/PageRange/**/*",
+    "src/components/PayloadRedirects/**/*",
+    "src/components/RichText/**/*",
+    "src/endpoints/seed/**/*",
+    "src/fields/defaultLexical.ts",
+    "src/fields/link.ts",
+    "src/fields/linkGroup.ts",
+    "src/Footer/**/*",
+    "src/Header/**/*",
+    "src/heros/**/*",
+    "src/plugins/**/*",
+    "src/search/**/*",
+    "src/utilities/formatAuthors.ts",
+    "src/utilities/generateMeta.ts",
+    "src/utilities/generatePreviewPath.ts",
+    "src/utilities/getRedirects.ts"
   ]
 }
